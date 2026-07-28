@@ -4,7 +4,7 @@
 
 BeautifullOdyssey is a RimWorld mod that enhances the visual appeal of buildings from the Odyssey DLC by replacing negative beauty values with positive ones.
 
-Why make this change? For example, the GravEngine—a large, blue, shining building—originally had a beauty value of -10. Personally, I would be impressed to have something like that in my house, so I changed its beauty value to +20.
+Why make this change? For example, the GravEngine. It is a large, blue, shining building. It originally had a beauty value of -10. Personally, I would be impressed to have something like that in my Room, so I changed its beauty value to +20.
 
 ## Features
 
